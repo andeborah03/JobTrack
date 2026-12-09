@@ -1,8 +1,8 @@
-JobTrack – Job Application Tracking System
+# JobTrack – Job Application Tracking System
 
 JobTrack is a full-stack web application developed to help job seekers organize, manage, and track their job applications in one place.
 
-Features
+## 🚀 Features
 
 - Add new job applications.
 - View all submitted applications.
@@ -12,30 +12,30 @@ Features
 - Dashboard displaying application statistics.
 - Form validation with required-field checks and date restrictions to prevent future application dates.
 
-Technology Stack
+## 🛠️ Technology Stack
 
-Frontend
+**Frontend**
 - Angular 21
 - TypeScript
 - HTML
 - CSS
 
-Backend
+**Backend**
 - Java
 - Spring Boot
 - REST APIs
 - Spring Data JPA
 
-Database
+**Database**
 - MySQL
 
-Development Tools
+**Development Tools**
 - IntelliJ IDEA
 - Visual Studio Code
 - Postman
 - Git and GitHub
 
-Project Structure
+## 📁 Project Structure
 
 ```text
 JobTracker/
@@ -48,7 +48,7 @@ JobTracker/
 └── README.md
 ```
 
-Application Overview
+## ⚙️ Application Overview
 
 The application follows a full-stack architecture.
 
@@ -57,12 +57,29 @@ The application follows a full-stack architecture.
 - MySQL is used to store job application details.
 - The frontend communicates with the backend through HTTP requests.
 
-Future Enhancements
+## 🔮 Future Enhancements
 
 - User authentication and authorization.
 - Enhanced dashboard analytics.
 
-
-Author
+## 👩‍💻 Author
 
 Developed as a full-stack development project using Java, Spring Boot, Angular, and MySQL.
+
+## 📸 Application Screenshots
+
+### 1. Dashboard Overview
+
+![Dashboard Overview](documentation/project-screenshots/dashboard-overview.PNG)
+
+### 2. Application List
+
+![Application List](documentation/project-screenshots/dashboard-list.PNG)
+
+### 3. Search and Filter
+
+![Search and Filter](documentation/project-screenshots/dashboard-search-bar.PNG)
+
+### 4. Add Application
+
+![Application Form](documentation/project-screenshots/application-form.PNG)
