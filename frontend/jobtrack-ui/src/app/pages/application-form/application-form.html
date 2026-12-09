@@ -1,0 +1,51 @@
+<section class="form-container">
+  <h2>Add New Application</h2>
+
+  <form #applicationForm="ngForm" (ngSubmit)="addApplication()">
+    <div class="form-group">
+      <label>Company Name <span class="required-star">*</span></label>
+      <input type="text" placeholder="Enter company name" [(ngModel)]="companyName" name="companyName" required
+        #company="ngModel" />
+      @if (company.invalid && company.touched) {
+      <small class="error-message">
+        Company name is required.
+      </small>
+      }
+    </div>
+
+    <div class="form-group">
+      <label>Job Role <span class="required-star">*</span></label>
+      <input type="text" placeholder="Enter job role" [(ngModel)]="jobRole" name="jobRole" required
+        #jobRoleInput="ngModel" />
+      @if (jobRoleInput.invalid && jobRoleInput.touched) {
+      <small class="error-message">
+        Job role is required.
+      </small>
+      }
+    </div>
+
+    <div class="form-group">
+      <label>Application Date <span class="required-star">*</span></label>
+      <input type="date" [(ngModel)]="applicationDate" name="applicationDate"
+       required  [max]="today" #appDate="ngModel" />
+      @if (appDate.invalid && appDate.touched) {
+      <small class="error-message">
+        Application date is required.
+      </small>
+      }
+    </div>
+
+    <div class="form-group">
+      <label>Status</label>
+      <select [(ngModel)]="status" name="status">
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Rejected">Rejected</option>
+        <option value="Offer">Offer</option>
+        <option value="On Hold">On Hold</option>
+      </select>
+    </div>
+
+    <button type="submit" [disabled]="applicationForm.invalid">Add Application</button>
+  </form>
+</section>

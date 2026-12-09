@@ -1,0 +1,114 @@
+<section class="welcome-section">
+  <div>
+    <h2>Hey, Andrea! Your career journey starts here! 
+      🚀</h2>
+    <p>Log in your current status ....</p>
+  </div>
+
+  <div class="welcome-count">
+    <span>Total Applications</span>
+    <h1>{{ totalApplications }}</h1>
+  </div>
+</section>
+
+<section class="summary-section">
+
+  <div class="summary-card">
+    <h3>Total Applications</h3>
+    <h2>{{ totalApplications }}</h2>
+  </div>
+
+  <div class="summary-card">
+    <h3>Interviews</h3>
+    <h2>{{ interviews }}</h2>
+  </div>
+
+  <div class="summary-card">
+    <h3>Pending</h3>
+    <h2>{{ pending }}</h2>
+  </div>
+
+  <div class="summary-card">
+    <h3>Offers</h3>
+    <h2>{{ offers }}</h2>
+  </div>
+
+</section>
+
+<section class="applications-section">
+
+  <h2>Recent Applications</h2>
+ 
+  <!-- Search and filter applications by company, role, or status to quickly find what you're looking for. -->
+  <div class="filter-section">
+
+  <!-- Search by company or role -->
+  <input class="search-box"
+    type="text"
+    placeholder="Search company or job role..."
+    [(ngModel)]="searchText"
+  />
+
+  <!-- Filter by application status -->
+  <select class="filter-controls" [(ngModel)]="selectedStatus">
+    <option value="All">All Applications</option>
+    <option value="Applied">Applied</option>
+    <option value="Interview">Interview</option>
+    <option value="Rejected">Rejected</option>
+    <option value="Offer">Offer</option>
+    <option value="On Hold">On Hold</option>
+  </select>
+
+  <button type="button" (click)="resetFilters()">
+  Reset 
+</button>
+
+</div>
+
+  <div class="application-list">
+
+    @for (app of filteredApplications; track app.id) {
+
+      <div class="application-card">
+
+        <div class="application-info">
+          <h3>{{ app.role }}</h3>
+          <p>{{ app.company }}</p>
+        </div>
+
+        <div class="application-date">
+          {{ app.applicationDate }}
+        </div>
+
+        <select class="application-status"
+  [ngClass]="{
+    'status-applied': app.status === 'Applied',
+    'status-interview': app.status === 'Interview',
+    'status-rejected': app.status === 'Rejected',
+    'status-offer': app.status === 'Offer',
+    'status-on-hold': app.status === 'On Hold'
+  }"
+   
+  [value]="app.status"
+  (change)="updateStatus(app, $event)"
+  >
+
+  <option value="Applied">Applied</option>
+  <option value="Interview">Interview</option>
+  <option value="Rejected">Rejected</option>
+  <option value="Offer">Offer</option>
+  <option value="On Hold">On Hold</option>
+  
+</select>
+
+<button (click)="deleteApplication(app)">
+  Delete
+</button>
+
+      </div> <!-- application-card -->
+
+    }
+
+  </div> <!-- application-list -->
+
+</section> <!-- applications-section -->

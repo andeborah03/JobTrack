@@ -1,0 +1,75 @@
+.form-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 50px;
+  background: #fffdfd;
+  border: 1px solid #f0e9ef;
+  border-radius: 18px;
+  box-shadow: 0 5px 18px rgba(80, 60, 90, 0.06);
+}
+
+.form-container h2 {
+  color: #51465b;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  
+  gap: 8px;
+  margin-bottom: 30px;
+}
+
+.form-group label {
+  color: #51465b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border: 1px solid #e5dce9;
+  border-radius: 9px;
+  background: #fff;
+  color: #51465b;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #b99bcf;
+  box-shadow: 0 0 0 3px rgba(99, 51, 133, 0.15);
+}
+
+.form-container button {
+    display: block;
+  margin: 0 auto;
+  padding: 11px 20px;
+  background: #50297a;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.form-container button:hover {
+  background: #6d587f;
+  transform: translateY(-2px);
+}
+
+.error-message {
+  color: #c56f78;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.required-star {
+  color: #c56f78;
+  font-weight: bold;
+  margin-left: 3px;
+}

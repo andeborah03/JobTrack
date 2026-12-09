@@ -1,0 +1,31 @@
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Java / Gradle
+**/.gradle/
+**/build/
+**/out/
+
+# Node / Angular
+**/node_modules/
+**/dist/
+**/.angular/cache/
+**/coverage/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Backup archives
+/backend/jobtrack-backend.zip
