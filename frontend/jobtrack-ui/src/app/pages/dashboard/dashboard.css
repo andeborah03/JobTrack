@@ -2,7 +2,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: linear-gradient(120deg, #efebf1, #661875);
+  background: linear-gradient(120deg, #dcd5e0, #5a1468);
   padding: 30px;
   border-radius: 20px;
   margin-bottom: 30px;
@@ -50,7 +50,7 @@
 
 .summary-card {
   text-align: center;
-  background: #f0e1f1;
+  background: #e8d8e9;
   padding: 24px;
   border-radius: 18px;
   border: 1px solid #f0e9ef;
@@ -171,31 +171,31 @@
 
 /* Applied - Lavender */
 .status-applied {
-  background: #eee5f5;
-  color: #806a98;
+  background: #cbaee0;
+  color: #140325;
 }
 
 /* Interview - Blue */
 .status-interview {
-  background: #e2edf5;
-  color: #64849e;
+  background: #97c8eb;
+  color: #041e33;
 }
 
 /* Rejected - Pink */
 .status-rejected {
-  background: #f5e1e2;
-  color: #ad7379;
+  background: #f5c5c7;
+  color: #70111b;
 }
 
 /* Offer - Sage green */
 .status-offer {
-  background: #e3ebdd;
-  color: #66805d;
+  background: #e3f3d7;
+  color: #184409;
 }
 
 .status-on-hold {
-  background: #f5f3e1;
-  color: #a69c6b;
+  background: #f7ec88;
+  color: #272206;
 }
 
 .application-card button {
@@ -252,7 +252,7 @@
   flex: 1;
   height: 50px;
   padding: 0 18px;
-  border: 1px solid #e1c9df;
+  border: 1px solid #4d0847;
   border-radius: 10px;
   background-color: #f4e9f3;
   color: #51415f;
@@ -269,7 +269,7 @@
 .filter-section input:focus {
   background-color: #ffffff;
   border-color: #bd8eb5;
-  box-shadow: 0 0 0 3px rgba(189, 142, 181, 0.15);
+  box-shadow: 0 0 2px 3px #a183a7;
 }
 
 /* Status dropdown */
@@ -278,8 +278,9 @@
   padding: 0 16px;
   border: 1px solid #e1c9df;
   border-radius: 10px;
-  background-color: #f4e9f3;
+  background-color: #e0ccdf;
   color: #51415f;
+  font-weight: 600;
   font-size: 14px;
   cursor: pointer;
   outline: none;

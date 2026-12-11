@@ -84,8 +84,11 @@ export class Dashboard implements OnInit {
 
 
   updateStatus(app: Application, event: Event) {
-
+    const previousStatus = app.status;
     const newStatus = (event.target as HTMLSelectElement).value as ApplicationStatus;
+    
+    app.status = newStatus;
+    this.cdr.markForCheck();
 
     this.applicationService.updateApplicationStatus(app, newStatus).subscribe({
       next: (updatedData) => {
@@ -96,6 +99,8 @@ export class Dashboard implements OnInit {
       ,
 
       error: (errMsg) => {
+        app.status = previousStatus;
+        this.cdr.markForCheck();
         console.error('Error updating application status:', errMsg);
       }
     })
